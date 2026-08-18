@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — AI Technology</title>
+<meta name="description" content="Get in touch with AI Technology for a project quote, support request or general enquiry.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo"><span class="mark">AI</span>TECHNOLOGY<span class="co"> Ltd.</span></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="help.html">Help</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-primary">Start a project</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-header">
+    <div class="wrap reveal in">
+      <div class="eyebrow">Contact</div>
+      <h1>Tell us what you're building — or what broke.</h1>
+      <p>Fill in the form and it goes straight to an engineer, not a queue. We reply within one business day, usually sooner.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="grid" style="grid-template-columns:1.4fr 1fr; gap:48px;">
+
+        <div class="reveal">
+          <div id="formSuccess" class="form-success">✓ Message sent. We'll reply within one business day.</div>
+          <form id="contactForm">
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" placeholder="Jordan Lee" required>
+              </div>
+              <div class="field">
+                <label for="email">Work email</label>
+                <input type="email" id="email" name="email" placeholder="jordan@company.com" required>
+              </div>
+              <div class="field">
+                <label for="company">Company</label>
+                <input type="text" id="company" name="company" placeholder="Company name">
+              </div>
+              <div class="field">
+                <label for="budget">Estimated budget</label>
+                <select id="budget" name="budget">
+                  <option>Under $10k</option>
+                  <option>$10k – $50k</option>
+                  <option>$50k – $150k</option>
+                  <option>$150k+</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="service">What do you need?</label>
+                <select id="service" name="service">
+                  <option>Software Development</option>
+                  <option>Cloud &amp; DevOps</option>
+                  <option>Applied AI &amp; ML</option>
+                  <option>Cybersecurity</option>
+                  <option>IT Consulting</option>
+                  <option>Managed Support</option>
+                  <option>Not sure — let's talk</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="message">Project details</label>
+                <textarea id="message" name="message" placeholder="What's the system, what's the problem, and what does 'done' look like?" required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send message →</button>
+            <p class="form-note">This form is a front-end preview — no data is transmitted yet. Wire it up to your inbox or CRM before going live.</p>
+          </form>
+        </div>
+
+        <div class="reveal">
+          <div class="info-card">
+            <h4>Email</h4>
+            <p><a href="mailto:hello@aitechnology.io">hello@aitechnology.io</a></p>
+            <p class="sub">General enquiries &amp; new projects</p>
+          </div>
+          <div class="info-card">
+            <h4>Phone</h4>
+            <p><a href="tel:+18005550132">+1 (800) 555-0132</a></p>
+            <p class="sub">Mon–Fri, 9am–6pm ET</p>
+          </div>
+          <div class="info-card">
+            <h4>Support</h4>
+            <p><a href="mailto:support@aitechnology.io">support@aitechnology.io</a></p>
+            <p class="sub">Existing clients — 24/7 monitored line</p>
+          </div>
+          <div class="info-card">
+            <h4>Office</h4>
+            <p>412 Foundry Street, Suite 300<br>Austin, TX 78701</p>
+            <p class="sub">By appointment</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="mark">AI</span>TECHNOLOGY</a>
+        <p>An IT engineering studio building software, cloud and AI systems for businesses that run on them daily.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Sitemap</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="help.html">Help</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">Software Development</a></li>
+          <li><a href="services.html">Cloud &amp; DevOps</a></li>
+          <li><a href="services.html">Applied AI &amp; ML</a></li>
+          <li><a href="services.html">Cybersecurity</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:hello@aitechnology.io">hello@aitechnology.io</a></li>
+          <li><a href="tel:+18005550132">+1 (800) 555-0132</a></li>
+          <li><a href="contact.html">Office locations</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AI Technology Ltd. All rights reserved.</span>
+      <span>Built for uptime.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
